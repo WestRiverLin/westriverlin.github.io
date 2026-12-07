@@ -163,19 +163,26 @@ a:hover {
 }
 
 .page-nav-list li + li {
-  margin-top: 8px;
+  margin-top: 10px;
 }
 
 .page-nav-list a {
+  display: block;
+  padding: 12px 16px;
+  border: 1px solid var(--blue-2);
+  border-radius: 6px;
   color: var(--blue);
+  background: var(--white);
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
 }
 
 .page-nav-list a:hover {
-  color: var(--navy);
-  text-decoration: underline;
+  color: var(--white);
+  background: var(--blue);
+  border-color: var(--blue);
 }
 
 .figure {
