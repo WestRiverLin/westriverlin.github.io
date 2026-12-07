@@ -117,13 +117,14 @@
     "i.skills.g2": { zh: "工具与编程", en: "Tools & Programming", ja: "ツールとプログラミング" },
     "i.skills.g3": { zh: "美术软件", en: "DCC Software", ja: "DCCソフトウェア" },
     "i.skills.cartoon": { zh: "卡通渲染", en: "Stylized Rendering", ja: "トゥーンレンダリング" },
+    "i.skills.perf": { zh: "移动端性能优化", en: "Mobile Performance Optimization", ja: "モバイル性能最適化" },
     "i.skills.crossengine": { zh: "跨引擎移植", en: "Cross-Engine Porting", ja: "クロスエンジン移植" },
     "i.skills.tooldev": { zh: "美术工具开发", en: "Art Tool Development", ja: "アートツール開発" },
     "i.about.title": { zh: "关于我", en: "About Me", ja: "自己紹介" },
     "i.about.summary": {
-      zh: "热爱游戏行业，兼具技术美术与独立游戏开发能力，拥有 <strong>8 年以上技术美术经验</strong>。作为 <strong>独立游戏开发者</strong>，一人使用 TapTap Maker 从 0 到 1 完成并上线《原胞：进化》，并独立开发 6 款以上可玩 Demo。先后使用 Unity、BigWorld、Messiah 等引擎参与多款已上线项目，擅长 <strong>Shader 编写、卡通渲染、PBR 流程与移动端性能优化</strong>；<strong>了解大模型后训练（SFT / RLHF / RL）</strong>，并自研 AI 贴图重绘工具落地到美术流程。作为《不休的乌拉拉》项目组<strong>唯一技术美术</strong>，<strong>从 0 到 1 独立负责全部技术美术</strong>，并带教 2 名新人 / 实习生，<strong>有一定的管理经验</strong>。资深主机与掌机玩家，拥有 3DS、Switch、PS5 等设备，Steam 游戏数 1000+。",
-      en: "Passionate about games, with <strong>8+ years of technical art experience</strong> and independent game development experience. As an <strong>indie game developer</strong>, I built and shipped <strong>Cell: Evolution</strong> solo from 0 to 1 using TapTap Maker, and developed 6+ playable demos on my own. Skilled in <strong>shader development, stylized rendering, PBR pipelines, and mobile performance optimization</strong> across Unity, BigWorld, and Messiah; <strong>familiar with LLM post-training (SFT / RLHF / RL)</strong> and built an in-house AI texture-redraw tool used in production. As the <strong>only technical artist</strong> on Ulala: Idle Adventure, I <strong>independently owned the full technical-art scope from 0 to 1</strong> and mentored 2 juniors / interns, <strong>with some management experience</strong>. A long-time console and handheld player with a 3DS, Switch, PS5, and a 1000+ Steam library.",
-      ja: "ゲームを愛し、<strong>8年以上のテクニカルアート経験</strong>とインディーゲーム開発経験を持つ。<strong>インディーゲーム開発者</strong>として、TapTap Makerで『原胞：進化』を一人で0から1まで開発・リリースし、6本以上のプレイ可能なデモを独自に制作。Unity、BigWorld、Messiahなどで複数のリリース済みタイトルに携わり、<strong>シェーダー開発、トゥーンレンダリング、PBRパイプライン、モバイル性能最適化</strong>を得意とする。<strong>大規模モデルのポストトレーニング（SFT / RLHF / RL）を理解</strong>し、実運用に活用した自社製AIテクスチャ再描画ツールを開発。『ウララ』ではチーム<strong>唯一のテクニカルアーティスト</strong>として<strong>全工程を0から1で担当</strong>し、新人／インターン2名を指導<strong>、一定のマネジメント経験あり</strong>。3DS、Switch、PS5とSteamゲーム1000本以上を所有するコンソール／携帯機プレイヤー。"
+      zh: "热爱游戏行业，兼具技术美术与独立游戏开发能力，拥有 <strong>8 年以上技术美术经验</strong>。作为 <strong>独立游戏开发者</strong>，一人使用 TapTap Maker 从 0 到 1 完成并上线《原胞：进化》，并独立开发 6 款以上可玩 Demo。先后使用 Unity、BigWorld、Messiah 等引擎参与多款已上线项目，擅长 <strong>Shader 编写、卡通渲染、PBR 流程与移动端性能优化</strong>；<strong>了解大模型后训练（SFT / RLHF / RL）</strong>，并自研 AI 贴图重绘工具落地到美术流程。作为《不休的乌拉拉》项目组<strong>唯一技术美术</strong>，<strong>从 0 到 1 独立负责全部技术美术与移动端性能优化</strong>，并带教 2 名新人 / 实习生，<strong>有一定的管理经验</strong>。资深主机与掌机玩家，拥有 3DS、Switch、PS5 等设备，Steam 游戏数 1000+。",
+      en: "Passionate about games, with <strong>8+ years of technical art experience</strong> and independent game development experience. As an <strong>indie game developer</strong>, I built and shipped <strong>Cell: Evolution</strong> solo from 0 to 1 using TapTap Maker, and developed 6+ playable demos on my own. Skilled in <strong>shader development, stylized rendering, PBR pipelines, and mobile performance optimization</strong> across Unity, BigWorld, and Messiah; <strong>familiar with LLM post-training (SFT / RLHF / RL)</strong> and built an in-house AI texture-redraw tool used in production. As the <strong>only technical artist</strong> on Ulala: Idle Adventure, I <strong>independently owned the full technical-art scope and mobile performance optimization from 0 to 1</strong> and mentored 2 juniors / interns, <strong>with some management experience</strong>. A long-time console and handheld player with a 3DS, Switch, PS5, and a 1000+ Steam library.",
+      ja: "ゲームを愛し、<strong>8年以上のテクニカルアート経験</strong>とインディーゲーム開発経験を持つ。<strong>インディーゲーム開発者</strong>として、TapTap Makerで『原胞：進化』を一人で0から1まで開発・リリースし、6本以上のプレイ可能なデモを独自に制作。Unity、BigWorld、Messiahなどで複数のリリース済みタイトルに携わり、<strong>シェーダー開発、トゥーンレンダリング、PBRパイプライン、モバイル性能最適化</strong>を得意とする。<strong>大規模モデルのポストトレーニング（SFT / RLHF / RL）を理解</strong>し、実運用に活用した自社製AIテクスチャ再描画ツールを開発。『ウララ』ではチーム<strong>唯一のテクニカルアーティスト</strong>として<strong>全工程とモバイル性能最適化を0から1で担当</strong>し、新人／インターン2名を指導<strong>、一定のマネジメント経験あり</strong>。3DS、Switch、PS5とSteamゲーム1000本以上を所有するコンソール／携帯機プレイヤー。"
     },
     "i.exp.title": { zh: "工作经历", en: "Experience", ja: "職歴" },
     "i.exp1.title": {
@@ -151,6 +152,11 @@
       en: "Mentored 2 juniors / interns, handling their technical-art onboarding and task breakdown.",
       ja: "新人／インターン2名を指導し、テクニカルアート分野のオンボーディングとタスク分解を担当。"
     },
+    "i.exp1.b5": {
+      zh: "参与《天下移动版》手游性能优化，负责移动端性能测试与报告；并参与《天下：万象》端游手机互通版的性能优化工作，为版本优化提供数据支撑与建议。",
+      en: "Contributed to mobile performance optimization for Tianxia Mobile (performance testing and reporting) and Tianxia: The World (the PC–mobile cross-play edition), providing data support and recommendations for version optimization.",
+      ja: "『天下モバイル』のモバイル性能最適化（性能テストとレポート）と、PC・モバイル相互運用版『天下：万象』の性能最適化に参加。バージョン最適化のためのデータと提案を提供。"
+    },
     "i.exp2.title": {
       zh: "厦门真有趣信息科技有限公司 — 技术美术",
       en: "Xiamen Zhenyouqu Information Technology — Technical Artist",
@@ -160,6 +166,11 @@
       zh: "参与《不休的乌拉拉》：从 0 到 1 负责全部技术美术（Shader 编写、美术规范制定、美术工具开发、性能优化），并推动美术规范在团队落地，项目从 DEMO 到海内外上线全流程跟进。",
       en: "On Ulala: Idle Adventure, as the team's only technical artist, owned the full technical-art scope from 0 to 1—shaders, art standards, tooling, and performance optimization—rolled out art standards across the team, and followed the project from demo to global launch.",
       ja: "『ウララ：アイドルアドベンチャー』でチーム唯一のテクニカルアーティストとして、シェーダー、制作規約、ツール開発、性能最適化のすべてを0から1で担当。制作規約をチームに浸透させ、デモから国内外リリースまで一貫して担当。"
+    },
+    "i.exp2.b2": {
+      zh: "独立负责《不休的乌拉拉》移动端性能优化，覆盖渲染、Draw Call、贴图与内存等维度，从 DEMO 到海内外上线持续调优。",
+      en: "Independently owned mobile performance optimization for Ulala: Idle Adventure, covering rendering, draw calls, textures, and memory from demo to global launch.",
+      ja: "『ウララ：アイドルアドベンチャー』のモバイル性能最適化を単独で担当。レンダリング、ドローコール、テクスチャ、メモリをデモから国内外リリースまで継続的にチューニング。"
     },
     "i.exp3.title": {
       zh: "武汉渲奇数字科技有限公司 — 客户端程序（实习）",
@@ -191,6 +202,11 @@
       zh: "参与跨引擎移植「开天计划」，将游戏从 BigWorld 引擎移植到 Messiah 引擎；自研两套美术资源跨引擎移植方案并申请获得专利：<strong>BigWorld To Messiah 粒子特效转换工具</strong>、<strong>BigWorld To Messiah 场景资源转移方案</strong>。",
       en: "Contributed to the cross-engine porting project \"Project Kaitian\", moving the game from BigWorld to Messiah, and designed two patented porting solutions: the <strong>BigWorld-to-Messiah particle effect converter</strong> and the <strong>BigWorld-to-Messiah scene asset transfer solution</strong>.",
       ja: "クロスエンジン移植「開天計画」に参加し、ゲームをBigWorldからMessiahへ移植。特許を取得した2つのソリューション、<strong>BigWorld→Messiahパーティクル変換ツール</strong>と<strong>BigWorld→Messiahシーンアセット移行ソリューション</strong>を設計。"
+    },
+    "i.proj1.b4": {
+      zh: "参与《天下移动版》手游性能优化，负责性能测试与报告；并参与《天下：万象》端游手机互通版的性能优化工作。",
+      en: "Contributed to mobile performance optimization for Tianxia Mobile (performance testing and reporting) and Tianxia: The World (the PC–mobile cross-play edition).",
+      ja: "『天下モバイル』のモバイル性能最適化（性能テストとレポート）と、PC・モバイル相互運用版『天下：万象』の性能最適化に参加。"
     },
     "i.proj2.title": {
       zh: "《代号：龙击社》",
@@ -226,6 +242,11 @@
       zh: "最终做到项目上线运营，并持续维护半年。",
       en: "Shipped the game to live operations and maintained it for six months.",
       ja: "最終的にサービスを開始し、半年間にわたり継続運用・保守を担当。"
+    },
+    "i.proj3.b4": {
+      zh: "作为唯一技术美术，独立负责移动端性能优化，制定并落地 Shader、Draw Call、贴图与内存等优化方案，保障项目在移动端流畅运行。",
+      en: "As the only technical artist, independently owned mobile performance optimization, delivering shader, draw call, texture, and memory optimizations to keep the game running smoothly on mobile.",
+      ja: "チーム唯一のテクニカルアーティストとしてモバイル性能最適化を単独で担当。シェーダー、ドローコール、テクスチャ、メモリの最適化を策定・実装し、モバイルでの快適な動作を実現。"
     },
     "i.tech.title": { zh: "工作内容精选", en: "Selected Work", ja: "仕事のハイライト" },
     "i.tech1.title": { zh: "材质效果开发", en: "Material & Effect Development", ja: "マテリアル／エフェクト開発" },
@@ -266,6 +287,23 @@
       zh: "Shader 分析管理工具：头文件引用分析、寄存器冲突分析与批量检测、Shader 批量编译。",
       en: "A shader analysis tool with header reference analysis, register conflict detection and batch checking, and batch compilation.",
       ja: "シェーダー解析管理ツール。ヘッダー参照解析、レジスタ競合の解析と一括検出、一括コンパイルに対応。"
+    },
+    "i.tech4.label": { zh: "性能优化", en: "Performance Optimization", ja: "性能最適化" },
+    "i.tech4.title": { zh: "移动端性能优化", en: "Mobile Performance Optimization", ja: "モバイル性能最適化" },
+    "i.tech4.b1": {
+      zh: "独立负责《不休的乌拉拉》移动端性能优化，从 Shader、Draw Call、贴图与内存等维度持续调优至海内外上线。",
+      en: "Independently owned mobile performance optimization for Ulala: Idle Adventure, tuning shaders, draw calls, textures, and memory from demo to global launch.",
+      ja: "『ウララ：アイドルアドベンチャー』のモバイル性能最適化を単独で担当。シェーダー、ドローコール、テクスチャ、メモリをデモから国内外リリースまで継続的にチューニング。"
+    },
+    "i.tech4.b2": {
+      zh: "参与《天下移动版》手游性能优化，负责移动端性能测试与报告，为版本优化提供数据支撑。",
+      en: "Contributed to mobile performance optimization for Tianxia Mobile, handling performance testing and reporting to inform version optimization.",
+      ja: "『天下モバイル』のモバイル性能最適化に参加し、性能テストとレポートを担当。バージョン最適化のためのデータを提供。"
+    },
+    "i.tech4.b3": {
+      zh: "参与《天下：万象》端游手机互通版，完成部分移动端性能优化相关工作。",
+      en: "Contributed to Tianxia: The World (the PC–mobile cross-play edition), completing part of its mobile performance optimization work.",
+      ja: "PC・モバイル相互運用版『天下：万象』に参加し、モバイル性能最適化の一部を担当。"
     },
     "i.cred.title": { zh: "证书 · 专利 · 奖项", en: "Certificates · Patents · Awards", ja: "資格 · 特許 · 受賞" },
     "i.cred1.title": { zh: "语言证书", en: "Languages", ja: "語学資格" },
@@ -361,6 +399,7 @@
     "p.tx.role": { zh: "我的职责", en: "My Role", ja: "担当" },
     "p.tx.role1": { zh: "使用网易自研 BigWorld、Messiah 引擎，负责材质效果开发，包括场景氛围、时装、坐骑、后处理、天气与地形方案等。", en: "Developed material effects on the in-house BigWorld and Messiah engines, covering scene atmosphere, costumes, mounts, post-processing, weather, and terrain.", ja: "自社製のBigWorld・Messiahエンジンでマテリアル表現を開発。シーン演出、衣装、マウント、ポストプロセス、天候、地形などを担当。" },
     "p.tx.role2": { zh: "开发引擎工具与美术工具，包括 AI 自动化贴图重绘工具、Shader 分析管理工具、资源转换工具等。", en: "Built engine and art tools, including AI texture redraw automation, shader analysis management, and asset conversion.", ja: "AI自動テクスチャ再描画、シェーダー解析管理、アセット変換などのエンジン／アートツールを開発。" },
+    "p.tx.role3": { zh: "参与《天下移动版》手游性能优化，负责移动端性能测试与报告，为版本优化提供数据支撑。", en: "Contributed to mobile performance optimization for Tianxia Mobile, handling performance testing and reporting to inform version optimization.", ja: "『天下モバイル』のモバイル性能最適化に参加し、性能テストとレポートを担当。バージョン最適化のためのデータを提供。" },
     "p.tx.ach": { zh: "技术成果", en: "Achievements", ja: "成果" },
     "p.tx.ach1": { zh: "参与「开天计划」跨引擎移植，将游戏从 BigWorld 引擎移植到 Messiah 引擎；自研两套美术资源跨引擎移植方案并申请获得专利：BigWorld To Messiah 粒子特效转换工具、BigWorld To Messiah 场景资源转移方案。", en: "Joined \"Project Kaitian\" to port the game from BigWorld to Messiah, and designed two patented cross-engine porting solutions: the BigWorld-to-Messiah particle converter and the BigWorld-to-Messiah scene transfer solution.", ja: "クロスエンジン移植「開天計画」に参加し、BigWorldからMessiahへ移植。特許を取得した2つのソリューション（BigWorld→Messiahパーティクル変換ツール、BigWorld→Messiahシーン移行ソリューション）を設計。" },
     "p.lj.title": { zh: "PBR 研发项目 《代号：龙击社》", en: "PBR R&D Project: Dragon Strike", ja: "PBR開発プロジェクト『コードネーム：龍撃社』" },
@@ -379,6 +418,8 @@
     "p.wl.bg1": { zh: "心动网络继《天天打波利》之后推出的第二款放置手游，主打轻松休闲与组队社交，覆盖国内与海外市场，并支持云游戏等多种游玩形态。", en: "XD's second idle game after Ragnarok Clicker, focused on casual play and co-op social features across domestic and overseas markets, with cloud gaming support.", ja: "XDが『ラグナロク・クリッカー』に続いてリリースした2作目の放置ゲーム。カジュアルさと協力ソーシャルを重視し、国内・海外市場とクラウドゲームに対応。" },
     "p.wl.role": { zh: "我的职责", en: "My Role", ja: "担当" },
     "p.wl.role1": { zh: "在项目初期即加入，完整地经历了从 DEMO 到内测直至海内外上线的全过程；作为项目组唯一技术美术，从零负责全部技术美术工作，包括 Shader 编写（卡通渲染为主）、美术规范制定、美术工具开发、性能优化等。", en: "Joined early and carried the project from demo to beta and global launch. As the team's only technical artist, owned all technical art from scratch—shaders (mainly stylized), art standards, tooling, and performance optimization.", ja: "開発初期から参加し、デモからベータ、国内外リリースまで一貫して担当。チーム唯一のテクニカルアーティストとして、シェーダー（主にトゥーンレンダリング）、制作規約、ツール開発、性能最適化など、すべてをゼロから担当。" },
+    "p.wl.perf": { zh: "性能优化", en: "Performance Optimization", ja: "性能最適化" },
+    "p.wl.perf1": { zh: "独立负责《不休的乌拉拉》移动端性能优化，从 Shader、Draw Call、贴图与内存等维度制定并落地优化方案，覆盖从 DEMO 到内测直至海内外上线的持续调优。", en: "Independently owned mobile performance optimization for Ulala: Idle Adventure, defining and shipping optimizations across shaders, draw calls, textures, and memory from demo through beta to global launch.", ja: "『ウララ：アイドルアドベンチャー』のモバイル性能最適化を単独で担当。シェーダー、ドローコール、テクスチャ、メモリなどの観点で最適化方針を策定・実装し、デモからベータ、国内外リリースまで継続的にチューニング。" },
     "p.wl.points": { zh: "技术要点", en: "Technical Highlights", ja: "技術ポイント" },
     "p.wl.points1": { zh: "Unity 引擎、卡通渲染 Shader、移动端性能优化、美术工具链与规范制定。", en: "Unity engine, stylized shaders, mobile performance optimization, and art toolchain and standards.", ja: "Unityエンジン、トゥーンレンダリングシェーダー、モバイル性能最適化、アートツールチェーンと制作規約。" },
 
@@ -487,7 +528,19 @@
     "t.tl.shader.cap1": { zh: "头文件引用分析", en: "Header reference analysis", ja: "ヘッダー参照解析" },
     "t.tl.shader.cap2": { zh: "寄存器冲突分析", en: "Register conflict analysis", ja: "レジスタ競合解析" },
     "t.tl.shader.cap3": { zh: "Shader 批量编译", en: "Batch shader compilation", ja: "シェーダー一括コンパイル" },
-    "t.tl.shader.cap4": { zh: "寄存器冲突批量检测", en: "Batch register conflict check", ja: "レジスタ競合一括検出" }
+    "t.tl.shader.cap4": { zh: "寄存器冲突批量检测", en: "Batch register conflict check", ja: "レジスタ競合一括検出" },
+    "t.pf.title": { zh: "移动端性能优化", en: "Mobile Performance Optimization", ja: "モバイル性能最適化" },
+    "t.pf.meta": { zh: "Performance · 2018 – 2026", en: "Performance · 2018 – 2026", ja: "性能 · 2018 – 2026" },
+    "t.pf.intro": { zh: "覆盖《不休的乌拉拉》与《天下移动版》两款手游的性能优化工作：在乌拉拉作为唯一技术美术独立负责移动端性能优化，在天下移动版参与性能测试与报告，聚焦保障移动端流畅运行。", en: "Mobile performance optimization across two titles—Ulala: Idle Adventure, where I independently owned optimization as the only technical artist, and Tianxia Mobile, where I handled performance testing and reporting—focused on keeping mobile builds running smoothly.", ja: "『ウララ：アイドルアドベンチャー』と『天下モバイル』の2タイトルでモバイル性能最適化に従事。ウララでは唯一のテクニカルアーティストとして単独で最適化を担当し、天下モバイルでは性能テストとレポートを担当。モバイルでの快適な動作を重視。" },
+    "t.pf.wl": { zh: "《不休的乌拉拉》 · 独立负责性能优化", en: "Ulala: Idle Adventure · Independently Owned Optimization", ja: "『ウララ：アイドルアドベンチャー』 · 単独担当の最適化" },
+    "t.pf.wl1": { zh: "作为项目组唯一技术美术，独立负责《不休的乌拉拉》移动端性能优化，覆盖从 DEMO 到内测直至海内外上线的持续调优。", en: "As the team's only technical artist, independently owned mobile performance optimization for Ulala: Idle Adventure, from demo through beta to global launch.", ja: "チーム唯一のテクニカルアーティストとして、『ウララ：アイドルアドベンチャー』のモバイル性能最適化を単独で担当。デモからベータ、国内外リリースまで継続的にチューニング。" },
+    "t.pf.wl.shader": { zh: "<strong>Shader 性能：</strong>控制卡通渲染 Shader 的复杂度与寄存器占用，在保证画面风格的前提下降低 GPU 开销。", en: "<strong>Shaders:</strong> controlled stylized-shader complexity and register usage to lower GPU cost while preserving the visual style.", ja: "<strong>シェーダー：</strong>トゥーンシェーダーの複雑さとレジスタ使用を制御し、画風を保ちながらGPU負荷を低減。" },
+    "t.pf.wl.draw": { zh: "<strong>Draw Call 与 Overdraw：</strong>优化渲染批次与半透明渲染，减少无效提交与过度绘制。", en: "<strong>Draw calls & overdraw:</strong> optimized batching and transparent rendering to reduce submissions and overdraw.", ja: "<strong>ドローコールとオーバードロー：</strong>バッチ処理と半透明描画を最適化し、不要な描画とオーバードローを削減。" },
+    "t.pf.wl.tex": { zh: "<strong>贴图与内存：</strong>通过压缩与图集等手段控制贴图与内存占用。", en: "<strong>Textures & memory:</strong> reduced texture and memory footprint through compression, atlasing, and asset management.", ja: "<strong>テクスチャとメモリ：</strong>圧縮やアトラス化などでテクスチャとメモリを削減。" },
+    "t.pf.wl.tune": { zh: "<strong>持续调优：</strong>随版本监控帧率、内存等指标，保障游戏在移动端流畅运行。", en: "<strong>Continuous tuning:</strong> monitored frame rate, memory, and other metrics across releases to keep the game running smoothly on mobile.", ja: "<strong>継続的なチューニング：</strong>バージョンごとにフレームレートやメモリなどの指標を監視し、モバイルでの快適な動作を維持。" },
+    "t.pf.tx": { zh: "《天下》系列 · 手游性能优化", en: "Tianxia Series · Mobile Performance Optimization", ja: "『天下』シリーズ · モバイル性能最適化" },
+    "t.pf.tx1": { zh: "参与《天下移动版》手游性能优化，负责移动端性能测试与报告：对移动端版本进行性能测试，定位帧率、内存等性能瓶颈，输出测试报告，为后续版本优化提供数据支撑与建议。", en: "Contributed to mobile performance optimization for Tianxia Mobile by owning performance testing and reporting: tested mobile builds, identified bottlenecks such as frame rate and memory, and produced reports to guide version optimization.", ja: "『天下モバイル』のモバイル性能最適化に参加し、性能テストとレポートを担当。モバイル版をテストし、フレームレートやメモリなどのボトルネックを特定、レポートをまとめてバージョン最適化のためのデータと提案を提供。" },
+    "t.pf.tx2": { zh: "参与《天下：万象》端游手机互通版，完成部分移动端性能优化相关工作。", en: "Contributed to Tianxia: The World (the PC–mobile cross-play edition), completing part of its mobile performance optimization work.", ja: "PC・モバイル相互運用版『天下：万象』に参加し、モバイル性能最適化の一部を担当。" }
   };
 
   var I18N = { zh: {}, en: {}, ja: {} };
