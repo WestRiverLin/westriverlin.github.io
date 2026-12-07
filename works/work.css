@@ -143,6 +143,29 @@ a:hover {
   margin-top: 10px;
 }
 
+.page-nav {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.page-nav-link {
+  display: inline-block;
+  padding: 9px 16px;
+  border: 1px solid var(--blue);
+  border-radius: 6px;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.page-nav-link:hover {
+  color: #ffffff;
+  background: var(--blue);
+}
+
 .figure {
   margin: 14px 0 0;
 }
