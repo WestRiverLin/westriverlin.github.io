@@ -120,11 +120,27 @@
     "i.skills.perf": { zh: "移动端性能优化", en: "Mobile Performance Optimization", ja: "モバイル性能最適化" },
     "i.skills.crossengine": { zh: "跨引擎移植", en: "Cross-Engine Porting", ja: "クロスエンジン移植" },
     "i.skills.tooldev": { zh: "美术工具开发", en: "Art Tool Development", ja: "アートツール開発" },
+    "i.skills.g4": { zh: "AI / 大模型", en: "AI / LLM", ja: "AI / 大規模モデル" },
+    "i.skills.ai.tool": { zh: "AI 贴图重绘工具", en: "AI Texture Redraw Tool", ja: "AIテクスチャ再描画ツール" },
+    "i.skills.ai.llm": { zh: "大模型后训练", en: "LLM Post-Training", ja: "大規模モデル ポストトレーニング" },
     "i.about.title": { zh: "关于我", en: "About Me", ja: "自己紹介" },
     "i.about.summary": {
       zh: "热爱游戏行业，兼具技术美术与独立游戏开发能力，拥有 <strong>8 年以上技术美术经验</strong>。作为 <strong>独立游戏开发者</strong>，一人使用 TapTap Maker 从 0 到 1 完成并上线《原胞：进化》，并独立开发 6 款以上可玩 Demo。先后使用 Unity、BigWorld、Messiah 等引擎参与多款已上线项目，擅长 <strong>Shader 编写、卡通渲染、PBR 流程与移动端性能优化</strong>；<strong>了解大模型后训练（SFT / RLHF / RL）</strong>，并自研 AI 贴图重绘工具落地到美术流程。作为《不休的乌拉拉》项目组<strong>唯一技术美术</strong>，<strong>从 0 到 1 独立负责全部技术美术与移动端性能优化</strong>，并带教 2 名新人 / 实习生，<strong>有一定的管理经验</strong>。资深主机与掌机玩家，拥有 3DS、Switch、PS5 等设备，Steam 游戏数 1000+。",
       en: "Passionate about games, with <strong>8+ years of technical art experience</strong> and independent game development experience. As an <strong>indie game developer</strong>, I built and shipped <strong>Cell: Evolution</strong> solo from 0 to 1 using TapTap Maker, and developed 6+ playable demos on my own. Skilled in <strong>shader development, stylized rendering, PBR pipelines, and mobile performance optimization</strong> across Unity, BigWorld, and Messiah; <strong>familiar with LLM post-training (SFT / RLHF / RL)</strong> and built an in-house AI texture-redraw tool used in production. As the <strong>only technical artist</strong> on Ulala: Idle Adventure, I <strong>independently owned the full technical-art scope and mobile performance optimization from 0 to 1</strong> and mentored 2 juniors / interns, <strong>with some management experience</strong>. A long-time console and handheld player with a 3DS, Switch, PS5, and a 1000+ Steam library.",
       ja: "ゲームを愛し、<strong>8年以上のテクニカルアート経験</strong>とインディーゲーム開発経験を持つ。<strong>インディーゲーム開発者</strong>として、TapTap Makerで『原胞：進化』を一人で0から1まで開発・リリースし、6本以上のプレイ可能なデモを独自に制作。Unity、BigWorld、Messiahなどで複数のリリース済みタイトルに携わり、<strong>シェーダー開発、トゥーンレンダリング、PBRパイプライン、モバイル性能最適化</strong>を得意とする。<strong>大規模モデルのポストトレーニング（SFT / RLHF / RL）を理解</strong>し、実運用に活用した自社製AIテクスチャ再描画ツールを開発。『ウララ』ではチーム<strong>唯一のテクニカルアーティスト</strong>として<strong>全工程とモバイル性能最適化を0から1で担当</strong>し、新人／インターン2名を指導<strong>、一定のマネジメント経験あり</strong>。3DS、Switch、PS5とSteamゲーム1000本以上を所有するコンソール／携帯機プレイヤー。"
+    },
+    "i.ai.title": { zh: "AI 能力", en: "AI Capabilities", ja: "AI能力" },
+    "i.ai1.title": { zh: "AI 贴图重绘工具", en: "AI Texture Redraw Tool", ja: "AIテクスチャ再描画ツール" },
+    "i.ai1.desc": {
+      zh: "自研 AI 自动化贴图重绘工具，落地到实际美术流程，借助 AI 提升贴图制作效率、减少人工重复劳动。",
+      en: "Built an in-house AI texture redraw automation tool used in production, boosting texture workflow efficiency and cutting repetitive manual work.",
+      ja: "自社開発したAIテクスチャ再描画ツールを実運用に導入し、テクスチャ制作の効率化と手作業の削減を実現。"
+    },
+    "i.ai2.title": { zh: "大模型后训练", en: "LLM Post-Training", ja: "大規模モデルのポストトレーニング" },
+    "i.ai2.desc": {
+      zh: "了解大模型后训练（SFT / RLHF / RL）技术，关注生成式 AI 与 LLM 在游戏内容生产中的应用。",
+      en: "Familiar with LLM post-training (SFT / RLHF / RL), with a focus on generative AI and LLM applications in game content production.",
+      ja: "大規模モデルのポストトレーニング（SFT / RLHF / RL）を理解し、生成AIとLLMのゲームコンテンツ制作への応用に関心。"
     },
     "i.exp.title": { zh: "工作经历", en: "Experience", ja: "職歴" },
     "i.exp1.title": {
