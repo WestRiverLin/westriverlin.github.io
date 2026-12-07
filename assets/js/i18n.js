@@ -418,7 +418,7 @@
     "p.tx.role3": { zh: "参与《天下移动版》手游性能优化，负责移动端性能测试与报告，为版本优化提供数据支撑。", en: "Contributed to mobile performance optimization for Tianxia Mobile, handling performance testing and reporting to inform version optimization.", ja: "『天下モバイル』のモバイル性能最適化に参加し、性能テストとレポートを担当。バージョン最適化のためのデータを提供。" },
     "p.tx.ach": { zh: "技术成果", en: "Achievements", ja: "成果" },
     "p.tx.ach1": { zh: "参与「开天计划」跨引擎移植，将游戏从 BigWorld 引擎移植到 Messiah 引擎；自研两套美术资源跨引擎移植方案并申请获得专利：BigWorld To Messiah 粒子特效转换工具、BigWorld To Messiah 场景资源转移方案。", en: "Joined \"Project Kaitian\" to port the game from BigWorld to Messiah, and designed two patented cross-engine porting solutions: the BigWorld-to-Messiah particle converter and the BigWorld-to-Messiah scene transfer solution.", ja: "クロスエンジン移植「開天計画」に参加し、BigWorldからMessiahへ移植。特許を取得した2つのソリューション（BigWorld→Messiahパーティクル変換ツール、BigWorld→Messiahシーン移行ソリューション）を設計。" },
-    "p.tx.more": { zh: "查看工作内容精选 →", en: "View selected work →", ja: "仕事のハイライトを見る →" },
+    "p.tx.more": { zh: "相关工作内容精选", en: "Related Selected Work", ja: "関連の仕事のハイライト" },
     "p.lj.title": { zh: "PBR 研发项目 《代号：龙击社》", en: "PBR R&D Project: Dragon Strike", ja: "PBR開発プロジェクト『コードネーム：龍撃社』" },
     "p.lj.meta": { zh: "Unity URP · PBR · 2020.1 – 2020.8", en: "Unity URP · PBR · 2020.1 – 2020.8", ja: "Unity URP · PBR · 2020.1 – 2020.8" },
     "p.lj.intro": { zh: "《代号：龙击社》是一款未公开的研发中 PBR 项目，使用 Unity URP 管线，定位相当于《不休的乌拉拉》的升级版；因公司业务调整，项目组在 DEMO 阶段解散。", en: "Dragon Strike was an unreleased PBR R&D project using Unity URP, positioned as an upgraded Ulala: Idle Adventure; the team disbanded at the demo stage due to business restructuring.", ja: "『コードネーム：龍撃社』はUnity URPを使った未公開のPBR開発プロジェクト。『ウララ』のアップグレード版という位置づけだったが、会社の事業再編によりDEMO段階で解散。" },

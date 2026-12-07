@@ -149,21 +149,33 @@ a:hover {
   border-top: 1px solid var(--line);
 }
 
-.page-nav-link {
-  display: inline-block;
-  padding: 9px 16px;
-  border: 1px solid var(--blue);
-  border-radius: 6px;
-  color: var(--blue);
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: color 0.15s ease, background 0.15s ease;
+.page-nav h2 {
+  margin: 0 0 12px;
+  color: var(--navy);
+  font-size: 18px;
+  letter-spacing: 0;
 }
 
-.page-nav-link:hover {
-  color: #ffffff;
-  background: var(--blue);
+.page-nav-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page-nav-list li + li {
+  margin-top: 8px;
+}
+
+.page-nav-list a {
+  color: var(--blue);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-nav-list a:hover {
+  color: var(--navy);
+  text-decoration: underline;
 }
 
 .figure {
